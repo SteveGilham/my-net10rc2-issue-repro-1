@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="global.json" />
+  </Folder>
+  <Project Path="Engine/Engine.fsproj" Id="4d026ecb-82a1-484c-90bd-9a02f4be868e" />
+  <Project Path="Repro/Repro.fsproj" />
+</Solution>
